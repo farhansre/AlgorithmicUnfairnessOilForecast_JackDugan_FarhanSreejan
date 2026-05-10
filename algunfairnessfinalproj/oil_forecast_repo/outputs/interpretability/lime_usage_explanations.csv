@@ -1,0 +1,21 @@
+target,state,source_year,predicted_next_year_value,rank,lime_feature_rule,lime_local_weight,direction
+next_year_petroleum_usage,CA,2023,98611.5983067099,1,0.50 < state_CA <= 1.00,5383.268712180035,pushes prediction up
+next_year_petroleum_usage,CA,2023,98611.5983067099,2,petroleum_total_thousand_barrels > 55701.25,5344.266316832657,pushes prediction up
+next_year_petroleum_usage,CA,2023,98611.5983067099,3,state_NY <= 0.00,4546.915517612808,pushes prediction up
+next_year_petroleum_usage,CA,2023,98611.5983067099,4,1767386.50 < natural_gas_total_billion_btu <= 2320344.75,4226.598243902564,pushes prediction up
+next_year_petroleum_usage,CA,2023,98611.5983067099,5,727.00 < natgas_supply_bcf <= 2181.75,4096.708349437389,pushes prediction up
+next_year_petroleum_usage,CA,2023,98611.5983067099,6,renewable_total_billion_btu > 507039.00,3838.907582855703,pushes prediction up
+next_year_petroleum_usage,CA,2023,98611.5983067099,7,2242087.00 < petroleum_energy_billion_btu <= 3367264.25,3222.370032891702,pushes prediction up
+next_year_petroleum_usage,CA,2023,98611.5983067099,8,2242087.00 < petroleum_energy_billion_btu_lag1 <= 3367264.25,2121.4175900337605,pushes prediction up
+next_year_petroleum_usage,CA,2023,98611.5983067099,9,renewable_total_billion_btu_lag1 > 493629.00,1764.9885467728764,pushes prediction up
+next_year_petroleum_usage,CA,2023,98611.5983067099,10,petroleum_total_thousand_barrels_lag1 > 53763.25,1512.745078436991,pushes prediction up
+next_year_petroleum_usage,NY,2023,10858.976437583997,1,state_CA <= 0.00,-5640.749318614473,pushes prediction down
+next_year_petroleum_usage,NY,2023,10858.976437583997,2,0.50 < state_NY <= 1.00,-4726.976300045029,pushes prediction down
+next_year_petroleum_usage,NY,2023,10858.976437583997,3,1272916.25 < natural_gas_total_billion_btu <= 1767386.50,-4094.153793375633,pushes prediction down
+next_year_petroleum_usage,NY,2023,10858.976437583997,4,natgas_supply_bcf <= 193.00,-3948.188345047635,pushes prediction down
+next_year_petroleum_usage,NY,2023,10858.976437583997,5,11784.00 < petroleum_total_thousand_barrels <= 34571.00,-3781.955637778969,pushes prediction down
+next_year_petroleum_usage,NY,2023,10858.976437583997,6,petroleum_energy_billion_btu <= 1387956.75,-3763.6724576570587,pushes prediction down
+next_year_petroleum_usage,NY,2023,10858.976437583997,7,246020.75 < renewable_total_billion_btu <= 308731.00,-3551.353040129022,pushes prediction down
+next_year_petroleum_usage,NY,2023,10858.976437583997,8,petroleum_energy_billion_btu_lag1 <= 1412787.00,-2007.4307717566815,pushes prediction down
+next_year_petroleum_usage,NY,2023,10858.976437583997,9,petroleum_total_thousand_barrels_lag1 <= 12701.25,-1477.2059549333194,pushes prediction down
+next_year_petroleum_usage,NY,2023,10858.976437583997,10,natgas_supply_bcf_lag1 <= 238.75,-1368.991568502346,pushes prediction down

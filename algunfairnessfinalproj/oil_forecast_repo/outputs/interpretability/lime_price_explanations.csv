@@ -1,0 +1,21 @@
+target,state,source_year,predicted_next_year_value,rank,lime_feature_rule,lime_local_weight,direction
+next_year_price,CA,2025,4.592752789483251,1,annual_price_mean > 3.72,0.5710050151859638,pushes prediction up
+next_year_price,CA,2025,4.592752789483251,2,annual_price_median > 3.79,0.3903865812217991,pushes prediction up
+next_year_price,CA,2025,4.592752789483251,3,renewable_total_billion_btu_lag2 > 493629.00,0.13356763929998164,pushes prediction up
+next_year_price,CA,2025,4.592752789483251,4,year > 2019.00,0.11543731654750124,pushes prediction up
+next_year_price,CA,2025,4.592752789483251,5,annual_price_mean_lag2 > 3.67,-0.06164962314383323,pushes prediction down
+next_year_price,CA,2025,4.592752789483251,6,-0.07 < price_yoy_pct <= 0.05,-0.0202922709119531,pushes prediction down
+next_year_price,CA,2025,4.592752789483251,7,0.50 < state_CA <= 1.00,0.01921919165007335,pushes prediction up
+next_year_price,CA,2025,4.592752789483251,8,250912.50 < renewable_total_billion_btu_lag1 <= 308731.00,-0.018618817104911246,pushes prediction down
+next_year_price,CA,2025,4.592752789483251,9,11784.00 < petroleum_total_thousand_barrels <= 34571.00,-0.016519363654171764,pushes prediction down
+next_year_price,CA,2025,4.592752789483251,10,1387956.75 < petroleum_energy_billion_btu <= 2242087.00,0.014819938981428525,pushes prediction up
+next_year_price,NY,2025,3.413606535622092,1,3.10 < annual_price_median <= 3.79,0.14974227156681838,pushes prediction up
+next_year_price,NY,2025,3.413606535622092,2,3.09 < annual_price_mean <= 3.72,0.13571219759477451,pushes prediction up
+next_year_price,NY,2025,3.413606535622092,3,year > 2019.00,0.11538836813806741,pushes prediction up
+next_year_price,NY,2025,3.413606535622092,4,250912.50 < renewable_total_billion_btu_lag2 <= 308731.00,-0.06294389531565404,pushes prediction down
+next_year_price,NY,2025,3.413606535622092,5,3.00 < annual_price_mean_lag2 <= 3.67,0.03834267225478409,pushes prediction up
+next_year_price,NY,2025,3.413606535622092,6,natgas_supply_bcf <= 181.50,-0.03733485071626337,pushes prediction down
+next_year_price,NY,2025,3.413606535622092,7,price_yoy_pct <= -0.07,-0.03665091971836808,pushes prediction down
+next_year_price,NY,2025,3.413606535622092,8,3.04 < annual_price_mean_lag1 <= 3.68,-0.031234683785345746,pushes prediction down
+next_year_price,NY,2025,3.413606535622092,9,petroleum_energy_billion_btu_lag2 <= 1412787.00,-0.02971006415985525,pushes prediction down
+next_year_price,NY,2025,3.413606535622092,10,250912.50 < renewable_total_billion_btu_lag1 <= 308731.00,-0.027407390126751734,pushes prediction down
